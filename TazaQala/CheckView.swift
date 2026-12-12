@@ -92,7 +92,7 @@ struct ResultView: View {
                     Button {
                         isMarked.toggle()
                     } label: {
-                        Label(isMarked ? "Добавлено в «Мой вклад»" : "Отложить для сдачи",
+                        Label(isMarked ? "Отложено для сдачи" : "Отложить для сдачи",
                               systemImage: isMarked ? "checkmark" : "tray.and.arrow.down")
                             .frame(maxWidth: .infinity, minHeight: 44)
                     }
